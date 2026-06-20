@@ -97,6 +97,12 @@ img { max-width: 100%; display: block; }
     letter-spacing: 0.15em;
 }
 
+.logo-img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
 .logo-icon {
     color: var(--color-accent);
     font-size: 1.2rem;
@@ -1062,6 +1068,12 @@ img { max-width: 100%; display: block; }
     margin-bottom: 1rem;
 }
 
+.footer-logo-img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
 .footer-tagline {
     font-size: 0.9rem;
     color: var(--color-text-secondary);
@@ -1113,6 +1125,65 @@ img { max-width: 100%; display: block; }
     font-style: italic;
 }
 
+
+/* ===== TRIDENT THEMATIC ELEMENTS ===== */
+.hero-trident-bg {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.trident-watermark {
+    width: 45vw;
+    max-width: 500px;
+    height: auto;
+    opacity: 0.025;
+    filter: grayscale(100%) brightness(2);
+}
+
+.section-trident {
+    width: 28px;
+    height: auto;
+    opacity: 0.6;
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+.trident-section-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.trident-float {
+    position: absolute;
+    width: 200px;
+    height: auto;
+    opacity: 0.03;
+}
+
+.trident-float-right {
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.trident-float-left {
+    left: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.footer-trident {
+    width: 20px;
+    height: auto;
+    opacity: 0.4;
+}
 
 /* ===== ANIMATIONS ===== */
 @keyframes fadeInUp {
